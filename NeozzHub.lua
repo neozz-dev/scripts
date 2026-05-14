@@ -1,4 +1,4 @@
-local Games = loadstring(game:HttpGet("https://raw.githubusercontent.com/LynX99-9/komtolmmek2script/refs/heads/main/GameList.lua"))()
+local Games = loadstring(game:HttpGet("https://raw.githubusercontent.com/neozz-dev/scripts/refs/heads/main/GameList.lua"))()
 
 local URL = Games[game.PlaceId]
 
